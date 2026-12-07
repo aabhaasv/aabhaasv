@@ -1,44 +1,43 @@
 
 # Aabhaas Vijayvergia
 
-**Software Engineer & Entrepreneur**
+**Software Engineer & Founder**
 
-Experience across enterprise AI, network infrastructure, and building software businesses from the ground up.
+Enterprise AI, network infrastructure, and product engineering.
+Engineering experience at **Hewlett Packard Enterprise** and **Juniper Networks**.
 
-![HPE](https://img.shields.io/badge/Hewlett_Packard_Enterprise-007D65?style=flat-square)
-![Juniper](https://img.shields.io/badge/Juniper_Networks-30363D?style=flat-square)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aabhaasv)
-[![Email](https://img.shields.io/badge/Email-30363D?style=flat-square&logo=gmail)](mailto:heyaabhaas@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/aabhaasv) · [Email](mailto:heyaabhaas@gmail.com)
 
-## Selected Work
+## Selected Projects
 
-### PartyDrop
-![Revenue](https://img.shields.io/badge/Revenue-%244%2C550%2B-8957E5?style=flat-square)
-![Users](https://img.shields.io/badge/Users-831-8957E5?style=flat-square)
-![Conversion](https://img.shields.io/badge/Paid_Conversion-60%25-8957E5?style=flat-square)
+### `01` — PartyDrop &nbsp; ![Revenue](https://img.shields.io/badge/%244%2C550%2B_revenue-8957E5?style=flat-square)
 
-End-to-end event infrastructure with ticketing, payments, QR check-in and conversational AI agents. Built and launched in under five weeks.
+Event infrastructure with integrated payments, QR ticketing, and conversational AI agents.
 
-`Node.js` `Supabase` `Stripe` `LLMs`
+**831 users · 499 paying customers · Launched in under 5 weeks**
 
-### Linkkup
-![Users](https://img.shields.io/badge/Active_Users-1%2C100%2B-388BFD?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-iOS_%26_Android-388BFD?style=flat-square)
+<sub>Node.js / Supabase / Stripe / LLMs</sub>
 
-Co-founded and engineered a cross-platform social application with messaging, event discovery and AI-powered SMS workflows.
+---
 
-`React Native` `Flask` `Supabase` `Docker`
+### `02` — Linkkup &nbsp; ![Users](https://img.shields.io/badge/1%2C100%2B_active_users-388BFD?style=flat-square)
 
-### [Amplify AI](https://github.com/vikram087/Amplify-AI)
-![Domain](https://img.shields.io/badge/Domain-AI_Infrastructure-D29922?style=flat-square)
+Cross-platform social application with messaging, event discovery, and AI-powered SMS workflows.
 
-Runtime optimization for recurring AI agent workflows, deterministic execution and reducing redundant LLM calls.
+<sub>React Native / Flask / Supabase / Docker</sub>
 
-`AI Agents` `LLMs` `Runtime Optimization`
+---
 
-### [Network Validator](https://github.com/aabhaasv/juniper-network-validator-simulation)
-![Domain](https://img.shields.io/badge/Domain-Network_Automation-238636?style=flat-square)
+### `03` — [Amplify AI](https://github.com/vikram087/Amplify-AI)
 
-Python-based network topology validation and automated router reachability testing.
+Agent runtime optimization through deterministic execution of recurring workflows and reduced LLM calls.
 
-`Python` `Networking` `Automation`
+<sub>AI Agents / LLMs / Runtime Optimization</sub>
+
+---
+
+### `04` — [Network Validator](https://github.com/aabhaasv/juniper-network-validator-simulation)
+
+Automated network topology validation and router reachability testing.
+
+<sub>Python / Networking / Automation</sub>
