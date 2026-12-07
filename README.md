@@ -1,10 +1,8 @@
 # Hey, I'm Aabhaas.
 
-**Software Engineer & Builder**  
-Industry experience at **HPE & Juniper Networks**. 
+**Software Engineer & Builder**
 
-UC Davis alum.  
-Always learning new things.
+Currently at **HPE**. Previously at **Juniper Networks**. UC Davis alum.
 
 [LinkedIn](https://www.linkedin.com/in/aabhaasv) · [Email](mailto:heyaabhaas@gmail.com)
 
@@ -27,13 +25,13 @@ Always learning new things.
 <h3>🧠 03. <a href="https://github.com/vikram087/Amplify-AI">Amplify AI</a></h3>
 <img alt="Top 10% of all YC applicants" src="https://img.shields.io/badge/Top_10%25_of_all_YC_applicants-F26522?style=flat-square"/>
 <p>Making AI agents faster and cheaper by compiling recurring workflows into reusable execution paths.</p>
-<p><strong>AI Agents · LLMs · Runtime Optimization</strong></p>
+<p><img src="https://skillicons.dev/icons?i=python,ts&amp;theme=dark" height="26" alt="Python and TypeScript"/> <img src="https://img.shields.io/badge/LLM-30363D?style=flat-square" height="26" alt="LLMs"/> <img src="https://img.shields.io/badge/Agent_Runtime-9E6A03?style=flat-square" height="26" alt="Agent Runtime"/> <br/><strong>Python · TypeScript · LLMs · Workflow Compilation</strong></p>
 </td><td align="center"><a href="amplify.png"><img src="amplify.png" width="260" alt="Amplify AI routing diagram"/></a></td></tr>
 <tr><td valign="top">
 <h3>🌐 04. <a href="https://github.com/aabhaasv/juniper-network-validator-simulation">Network Validator</a></h3>
 <img alt="Network Automation" src="https://img.shields.io/badge/Network_Automation-238636?style=flat-square"/>
 <p>Built a Python tool to validate network topologies and test router reachability while preparing for Juniper.</p>
-<p><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" height="26" alt=""/> <strong>Python · Networking · Automation</strong></p>
+<p><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" height="26" alt="Python"/> <img src="https://img.shields.io/badge/Routing-238636?style=flat-square" height="26" alt="Routing"/> <img src="https://img.shields.io/badge/Topology-30363D?style=flat-square" height="26" alt="Topology"/> <img src="https://img.shields.io/badge/Automation-30363D?style=flat-square" height="26" alt="Automation"/> <br/><strong>Python · Routing · Network Topology · Reachability Testing</strong></p>
 </td><td align="center"><img src="network.svg" width="260" alt="Illustrative router topology"/></td></tr>
 </table>
 
