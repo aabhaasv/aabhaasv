@@ -1,43 +1,57 @@
 
-# Aabhaas Vijayvergia
+# Hey, I'm Aabhaas.
 
-**Software Engineer & Founder**
+**Software Engineer & Builder**
 
-Enterprise AI, network infrastructure, and product engineering.
-Engineering experience at **Hewlett Packard Enterprise** and **Juniper Networks**.
+Engineering @ HPE & Juniper Networks. UC Davis alum.
+
+Curious by nature. Builder by choice.
 
 [LinkedIn](https://www.linkedin.com/in/aabhaasv) · [Email](mailto:heyaabhaas@gmail.com)
 
-## Selected Projects
+## Things I've built
 
-### `01` — PartyDrop &nbsp; ![Revenue](https://img.shields.io/badge/%244%2C550%2B_revenue-8957E5?style=flat-square)
+### `01` [PartyDrop](https://partydrop.live)
 
-Event infrastructure with integrated payments, QR ticketing, and conversational AI agents.
+![Revenue](https://img.shields.io/badge/%244%2C550%2B_revenue-8957E5?style=flat-square)
+![Users](https://img.shields.io/badge/831_users-8957E5?style=flat-square)
+![Conversion](https://img.shields.io/badge/60%25_paid_conversion-8957E5?style=flat-square)
 
-**831 users · 499 paying customers · Launched in under 5 weeks**
+Built an event business from scratch in under five weeks, including ticketing, payments and AI agents.
 
 <sub>Node.js / Supabase / Stripe / LLMs</sub>
 
 ---
 
-### `02` — Linkkup &nbsp; ![Users](https://img.shields.io/badge/1%2C100%2B_active_users-388BFD?style=flat-square)
+### `02` Linkkup
 
-Cross-platform social application with messaging, event discovery, and AI-powered SMS workflows.
+![Users](https://img.shields.io/badge/1%2C100%2B_active_users-1F6FEB?style=flat-square)
+![Platform](https://img.shields.io/badge/iOS_%26_Android-1F6FEB?style=flat-square)
+
+Built a social platform to make college a little less lonely.
 
 <sub>React Native / Flask / Supabase / Docker</sub>
 
 ---
 
-### `03` — [Amplify AI](https://github.com/vikram087/Amplify-AI)
+### `03` [Amplify AI](https://github.com/vikram087/Amplify-AI)
 
-Agent runtime optimization through deterministic execution of recurring workflows and reduced LLM calls.
+![YC](https://img.shields.io/badge/Top_10%25_of_all_YC_applicants-F26522?style=flat-square)
 
-<sub>AI Agents / LLMs / Runtime Optimization</sub>
+Making AI agents faster and cheaper by eliminating redundant LLM calls.
+
+<sub>AI Agents / Runtime Optimization</sub>
 
 ---
 
-### `04` — [Network Validator](https://github.com/aabhaasv/juniper-network-validator-simulation)
+### `04` [Network Validator](https://github.com/aabhaasv/juniper-network-validator-simulation)
 
-Automated network topology validation and router reachability testing.
+![Networking](https://img.shields.io/badge/Network_Automation-238636?style=flat-square)
 
-<sub>Python / Networking / Automation</sub>
+Automated router reachability testing and network topology validation.
+
+<sub>Python / Networking</sub>
+
+---
+
+Away from the keyboard: soccer, Muay Thai and traveling.
