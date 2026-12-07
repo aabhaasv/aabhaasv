@@ -1,8 +1,8 @@
 # Hey, I'm Aabhaas.
 
 **Software Engineer & Builder**  
-Engineering experience at **HPE & Juniper Networks**. UC Davis alum.  
-Curious by nature. Builder by choice.
+Industry experience at **HPE & Juniper Networks**. UC Davis alum.  
+Always learning new things.
 
 [LinkedIn](https://www.linkedin.com/in/aabhaasv) · [Email](mailto:heyaabhaas@gmail.com)
 
