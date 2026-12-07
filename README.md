@@ -1,41 +1,16 @@
-
 # Aabhaas Vijayvergia
 
-**Software Engineer & Founder**
+**Software Engineer & Founder** · UC Davis CS · HPE / Juniper Networks
 
-UC Davis Computer Science · HPE · Juniper Networks
+Building software, launching products, solving real problems.
 
-[LinkedIn](https://www.linkedin.com/in/aabhaasv) / [Email](mailto:heyaabhaas@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/aabhaasv) · [Email](mailto:heyaabhaas@gmail.com)
 
----
+### Selected projects
 
-### Selected Work
-
-#### Amplify AI — AI Infrastructure
-Built a runtime optimization layer that learns recurring agent workflows, compiles deterministic execution paths, and eliminates unnecessary LLM calls with automatic fallback.
-
-`AI Agents` `Runtime Optimization` `Python` `TypeScript`
-
-**Top 10% of YC applicants**
-
-#### PartyDrop — Event Infrastructure
-Built an end-to-end platform for event ticketing, payments, QR check-in, and autonomous conversational agents in under five weeks.
-
-`Node.js` `Supabase` `Stripe` `LLMs`
-
-**831 users · 499 paying customers · $4,550+ revenue**
-
-#### Linkkup — Social Platform
-Built and launched a cross-platform mobile application for campus events, messaging, and social discovery.
-
-`React Native` `Flask` `Supabase` `Docker`
-
-**1,100+ active users · iOS & Android**
-
----
-
-### Background
-
-- **Hewlett Packard Enterprise** — AI Software Engineering
-- **Juniper Networks** — Software Engineering
-- **UC Davis** — B.S. Computer Science
+<p align="center">
+  <img src="assets/partydrop.svg" width="48%" alt="PartyDrop — $4,550+ revenue, 831 users, 499 paid" />
+  <img src="assets/linkkup.svg" width="48%" alt="Linkkup — 1,100+ active users, iOS and Android" />
+  <a href="https://github.com/vikram087/Amplify-AI"><img src="assets/amplify.svg" width="48%" alt="Amplify AI — Agent runtime optimization" /></a>
+  <a href="https://github.com/aabhaasv/juniper-network-validator-simulation"><img src="assets/network.svg" width="48%" alt="Network Validator — Python router reachability testing" /></a>
+</p>
