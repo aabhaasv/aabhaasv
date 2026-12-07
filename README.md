@@ -1,73 +1,41 @@
-<img src="banner.svg" width="100%" alt="Aabhaas Vijayvergia — software, systems, ventures" />
 
-`01 / OPERATOR`
+# Aabhaas Vijayvergia
 
-### I build software that leaves the terminal.
+**Software Engineer & Founder**
 
-Computer Science, UC Davis. Engineering experience at HPE and Juniper Networks. Built and shipped two ventures from scratch.
+UC Davis Computer Science · HPE · Juniper Networks
 
-[LinkedIn ↗](https://www.linkedin.com/in/aabhaasv) · [Contact ↗](mailto:heyaabhaas@gmail.com)
-
----
-
-`02 / EXECUTION RECORD`
-
-| Product users¹ | Revenue | Paid conversion² |
-| :--- | :--- | :--- |
-| **1,900+** | **$4,550+** | **60%** |
-
-<sub>¹ Combined product user counts. ² PartyDrop.</sub>
+[LinkedIn](https://www.linkedin.com/in/aabhaasv) / [Email](mailto:heyaabhaas@gmail.com)
 
 ---
 
-`03 / SYSTEMS SHIPPED`
+### Selected Work
 
-### SYS_001 — PartyDrop
+#### Amplify AI — AI Infrastructure
+Built a runtime optimization layer that learns recurring agent workflows, compiles deterministic execution paths, and eliminates unnecessary LLM calls with automatic fallback.
 
-Event infrastructure, payments, QR check-in and AI support.
+`AI Agents` `Runtime Optimization` `Python` `TypeScript`
 
-```text
-Client ── Node.js ──┬── AI agents
-                    ├── Stripe
-                    └── Supabase
-```
+**Top 10% of YC applicants**
 
-`831 users` · `499 paying customers` · `Under 5 weeks to launch`
+#### PartyDrop — Event Infrastructure
+Built an end-to-end platform for event ticketing, payments, QR check-in, and autonomous conversational agents in under five weeks.
 
-### SYS_002 — Linkkup
+`Node.js` `Supabase` `Stripe` `LLMs`
 
-Mobile social infrastructure for university campuses.
+**831 users · 499 paying customers · $4,550+ revenue**
 
-```text
-iOS / Android ── Flask API ── Supabase
-```
+#### Linkkup — Social Platform
+Built and launched a cross-platform mobile application for campus events, messaging, and social discovery.
 
-`1,100+ active users` · `React Native` · `Docker`
+`React Native` `Flask` `Supabase` `Docker`
 
-### SYS_003 — [Network Validator](https://github.com/aabhaasv/juniper-network-validator-simulation)
-
-Python-based network topology and reachability validation.
-
-### SYS_004 — [Daylog](https://github.com/aabhaasv/daylog)
-
-Personal time tracking and activity logging.
+**1,100+ active users · iOS & Android**
 
 ---
 
-`04 / ENGINEERING DOMAINS`
+### Background
 
-```text
-engineering/
-├── intelligence/    LLMs, Agents, MCP
-├── applications/    React, Node.js, Flask
-├── infrastructure/  Linux, Docker, SQL
-└── networking/      TCP/IP, BGP, VXLAN
-```
-
----
-
-`05 / ACTIVITY LOG`
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aabhaasv&amp;bg_color=0d1117&amp;color=7ee787&amp;line=238636&amp;point=ffffff&amp;hide_border=true" width="100%" alt="GitHub contribution activity" />
-
-<sub>EOF // AABHAASV</sub>
+- **Hewlett Packard Enterprise** — AI Software Engineering
+- **Juniper Networks** — Software Engineering
+- **UC Davis** — B.S. Computer Science
